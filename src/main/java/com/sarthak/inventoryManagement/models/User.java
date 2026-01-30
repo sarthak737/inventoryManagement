@@ -2,7 +2,7 @@ package com.sarthak.inventoryManagement.models;
 
 import com.sarthak.inventoryManagement.enums.UserRole;
 import jakarta.persistence.*;
-import jakarta.transaction.Transaction;
+import com.sarthak.inventoryManagement.models.Transaction;
 import jakarta.validation.constraints.NotBlank;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
